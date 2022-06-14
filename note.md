@@ -28,7 +28,7 @@
 ```
 $ gcc  hello.c
 ```
-  可使用-o參數命名輸出的執行檔。
+&emsp;可使用-o參數命名輸出的執行檔。
 ```
 $ gcc -o h hello.c
 ```
@@ -92,3 +92,9 @@ $ gcc -g hello.c -o h
 3. 跳躍指令 : JMP，JGT，JGE等。
 4. 堆疊指令 : PUSH，POP等。
 
+* 比較指令 : 條件旗標的N、Z旗標值，可以用來代表比較結果，當執行CMP Ra，Rb動作後，可能會有下列情形 : 
+1. 若 Ra &gt; Rb，則 N = 0，Z = 0。
+2. 若 Ra &lt; Rb，則 N = 1，Z = 0。
+3. 若 Ra = Rb，則 N = 0，Z = 1。 
+
+&emsp;用來進行條件跳躍的JGT、JGE、JLT、JLE、JEQ、JNE等指令，就可以根據N、Z旗標決定是否進行跳躍。
